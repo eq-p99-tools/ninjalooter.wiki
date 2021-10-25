@@ -60,7 +60,7 @@ If you are not an administrator of an EQDKP+ website, raid ticks should be expor
 
 ### Export
 1. When the raid is done (or when your shift is over), select “File > Export to EQDKPlus”.
-2. Save the file with a reasonable name (recommended pattern is `[Guild Name] [Target] [YY-MM-DD] [Start Time]-[End Time]]`) and share it with an EQDKP+ website administrator.
+2. Save the file with a reasonable name (recommended pattern is `[Guild Name] [Target] [YY-MM-DD] [Start Time]-[End Time]`) and share it with an EQDKP+ website administrator.
 
 ### Upload
 Coming Soon
