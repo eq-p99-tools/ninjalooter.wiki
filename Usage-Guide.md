@@ -11,11 +11,11 @@ During a raid, one volunteer at a time will:
 **Windows users**:
 1. Download the latest version of NinjaLooter and unzip the executable into any location on your computer (recommend putting it in a folder called “NinjaLooter”)
 2. In NinjaLooter:
-   - Select “File > Set Log Directory”. Find the “Logs” directory where you’ve installed EverQuest.
-   - Select “Bidding > Alliance > [Guild_Name]”
-   - Select “Bidding > Drop Channels > ooc” (or configure as needed)
-   - Select “Bidding > Bid Channels > auc” (or configure as needed)
-   - Select “Bidding > Restrict to Alliance”
+   - Select `File > Set Log Directory`. Find the “Logs” directory where you’ve installed EverQuest.
+   - Select `Bidding > Alliance > [Guild_Name]`
+   - Select `Bidding > Drop Channels > ooc` (or configure as needed)
+   - Select `Bidding > Bid Channels > auc` (or configure as needed)
+   - Select `Bidding > Restrict to Alliance`
    - On the “Attendance Logs” tab, in the “Active Auctions” section, select “auc” (or whatever you use as the primary bidding channel) from the empty dropdown on the right.
 
 > The described configuration expects players to announce item drops in `/ooc` and for auctions to take place in `/auc`. Your guild may choose different channels as you see fit.
@@ -67,3 +67,12 @@ Coming Soon
 
 ### Demo Video
 Coming Soon
+
+### Additional Configuration
+A number of additional options are available to configure in `ninjalooter.ini`. Some examples are:
+
+`[default]`
+* `drop_cooldown`: number of seconds to wait before re-detecting the same item name as a valid drop
+* `min_bid_time`: number of seconds to start the bid timer
+* `numbers`: a comma separated list of numbers to cycle through for random rolls
+* `alliances`: a comma separated list of available alliances in the format `Alliance:Guild1,Guild2,etc`. Configure this if you need to add a new alliance for your guild.
