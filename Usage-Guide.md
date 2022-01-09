@@ -15,7 +15,7 @@ During a raid, one volunteer at a time will:
    - Select `Bidding > Alliance > [Guild_Name]`
    - Select `Bidding > Drop Channels > ooc` (or configure as needed)
    - Select `Bidding > Bid Channels > auc` (or configure as needed)
-   - Select `Bidding > Restrict to Alliance`
+   - Deselect `Bidding > Restrict to Alliance` if it is checked (this feature causes more trouble than it adds in value).
    - On the “Attendance Logs” tab, in the “Active Auctions” section, select “auc” (or whatever you use as the primary bidding channel) from the empty dropdown on the right.
 
 > The described configuration expects players to announce item drops in `/ooc` and for auctions to take place in `/auc`. Your guild may choose different channels as you see fit.
@@ -26,7 +26,7 @@ During a raid, one volunteer at a time will:
 3. Run `python ninjalooter.py`
 
 **In EverQuest**:
-1. Create a macro for taking attendance -- the macro must first send a message that includes “RAIDTICK” in any channel, then the `/who` command with no parameters.
+1. Create a macro for taking attendance -- the macro must first send a message that includes “RAIDTICK” in any channel, then the `/who` command (typically with no parameters) that will show everyone of interest.
 2. In the “Options > Keys” menu in EverQuest, set a hotkey for “Paste from Clipboard”.
 
 You’re all set to manage DKP for raids!
@@ -42,7 +42,7 @@ If you are not an administrator of an EQDKP+ website, raid ticks should be expor
 1. Ensure NinjaLooter is running
 2. At the start of every hour, press your “RAIDTICK” macro once. This will create an entry on the “Attendance Logs” tab with the “RT” (raid tick) toggle set. Note that all `/who` activity will show up in this tab, but only those marked as a raid tick will be exported.
 3. Ask all raiders who are piloting a character that is not their own to send you a tell during the raid tick matching `/t [Your Name] creditt [Their Name]`. The two “t” characters are required and are not a typo. This will create a record that they were playing another character, ensuring that they get the attendance DKP instead of the owner of the piloted character.
-4. Review that the attendance record was taken correctly by double-clicking it. You will see other players from outside the alliance listed; ignore them, they will be removed when uploaded to the EQDKP+ website. Please remove any guildmembers that are AFK and not part of the raid (e.g.: socking another target in the zone).
+4. Review that the attendance record was taken correctly by double-clicking it. You will see other players from outside the guild/alliance listed; ignore them, they will be removed when uploaded to the EQDKP+ website. Please remove any guildmembers that are AFK and not part of the raid (e.g.: socking another target in the zone).
 5. To record additional notes (for example: extra DKP to be awarded for participation during this raid tick, or an auction result not tracked inside the app), record this by sending a gratss message to any channel:
     - `/say gratss [notes]`
     - The two “s” characters are required and are not a typo.
@@ -59,14 +59,14 @@ If you are not an administrator of an EQDKP+ website, raid ticks should be expor
     - The two “s” characters are required and are not a typo.
 
 ### Export
-1. When the raid is done (or when your shift is over), select “File > Export to EQDKP+”.
-2. Save the file with a reasonable name (our recommended pattern is `[Target] [YY-MM-DD] [Start Time]-[End Time]`) and share it with an EQDKP+ website administrator.
+1. When the raid is done (or when your shift is over), select “File > Export to EQDKP+”. It is important that you choose this one, and not the other export option. Both will create Excel files, but only the EQDKP+ export will be in the proper format for import.
+2. Save the file with a reasonable name (our recommended pattern is `[Target] [YY-MM-DD] [Start Time]-[End Time]`) and share it with an EQDKP+ website administrator, or upload it yourself if you know how to do that (the RaidLog Import process is currently outside the scope of this document).
 
 ### Upload
-Coming Soon
+Coming ~Soon~Eventually
 
 ### Demo Video
-Coming Soon
+Coming ~Soon~Eventually
 
 ### Additional Configuration
 A number of additional options are available to configure in `ninjalooter.ini`. Some examples are:
