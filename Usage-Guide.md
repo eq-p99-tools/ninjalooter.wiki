@@ -63,10 +63,10 @@ If you are not an administrator of an EQDKP+ website, raid ticks should be expor
 2. Save the file with a reasonable name (our recommended pattern is `[Target] [YY-MM-DD] [Start Time]-[End Time]`) and share it with an EQDKP+ website administrator, or upload it yourself if you know how to do that (the RaidLog Import process is currently outside the scope of this document).
 
 ### Upload
-Coming ~Soon~Eventually
+[Video tutorial on how to upload NinjaLooter exports to EQ DKP Plus](https://www.youtube.com/watch?v=sriX0WNKsNQ)
 
 ### Demo Video
-Coming ~Soon~Eventually
+[Video tutorial of NinjaLooter](https://www.youtube.com/watch?v=avU5WHs1UFs)
 
 ### Additional Configuration
 A number of additional options are available to configure in `ninjalooter.ini`. Some examples are:
